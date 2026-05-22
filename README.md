@@ -93,10 +93,10 @@ python task_manager.py list
 
 Come ready to discuss:
 
-1. **Where did AI save you the most time?**  *(boilerplate, syntax, figuring out structure)*
+1. **Where did AI save you the most time?** 
 
-2. **Where did you have to be the engineer?**  *(edge cases, data migration, correctness)*
+2. **Where did you have to be the engineer?**
 
-3. **Did AI ever produce code that ran but was wrong?**  What does that mean for how you'd use it on a real team?
+3. **Did AI ever produce code that ran but was wrong?** 
 
 Briefly summarize your thoughts in the worksheet
